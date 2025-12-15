@@ -284,3 +284,6 @@ We welcome contributions! Please see our [Contributing Guide](.github/CONTRIBUTI
 This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
 <p align="center">Made with ❤️ by the Sim Team</p>
+
+## Starting a fresh sim-style repo
+Want a clean monorepo with the same layout but without copying this codebase? Follow the step-by-step scaffold guide in [`docs/new-repo-scaffold.md`](docs/new-repo-scaffold.md) to initialize workspaces, create core folders, and wire up Turbo/Bun from scratch.
